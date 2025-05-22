@@ -24,4 +24,5 @@ This is a brief list of addresses to various resources that comprise the Alpine 
 The diagram below shows the architecture of the data platform and its resources. The details of each 
 resource are presented in the next sections.
 
-![Citi_Bike drawio](https://github.com/user-attachments/assets/30b41070-b68b-4973-8534-e865b318d976)
+![Citi_Bike](https://github.com/user-attachments/assets/d6e04d86-25af-46ac-ac1b-2c9c45b31b70)
+
