@@ -14,7 +14,7 @@ This is a brief list of addresses to various resources that comprise the Alpine 
 | Name  | Address |
 | ------------- | ------------- |
 | Azure Blob Source Data | https://citibike4clay.blob.core.windows.net/citi-bike/data/  |
-| Amazon S3 Bucket Source Data | s3://snowflake-workshop-lab/weather-nyc  |
+| Amazon S3 Bucket Source Data | http://snowflake-workshop-lab.s3.amazonaws.com  |
 | GitHub | https://github.com/claydsoncoelho/dbt_citi_bike  |
 | Snowflake| https://qhxkzjt-py85699.snowflakecomputing.com  |
 | Power BI| https://app.powerbi.com/groups/me/reports/5b67c3fb-0ad1-4d61-87ba-bc51ff7c239f?experience=power-bi&subfolderId=8864  |
@@ -32,3 +32,12 @@ The Azure Storage Account contains all csv files with trip data for the entire y
 **Address**: https://citibike4clay.blob.core.windows.net/citi-bike/data/
 
 ![image](https://github.com/user-attachments/assets/ff020fe3-e359-446d-a651-3c5092005de8)
+
+## Amazon S3 Bucket
+
+The Amazon S3 Bucket contains all json files with weather data of New York City.
+**Address**: s3://snowflake-workshop-lab/weather-nyc
+**Http Address**: https://snowflake-workshop-lab.s3.amazonaws.com
+
+![image](https://github.com/user-attachments/assets/d7853ecc-45f6-4d14-90c0-aa1b66ef0895)
+
