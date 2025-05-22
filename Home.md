@@ -48,5 +48,7 @@ A temporary Snowflake account was created for this project, which is likely expi
 ### External Stages
 Two external stages were created to access the files in their respective storage cloud providers:
 
-* RAW.CITI_BIKE.AZURE_CITI_BIKE: azure://citibike4clay.blob.core.windows.net/citi-bike/data/
-* RAW.CITI_BIKE.S3_NYC_WEATHER: s3://snowflake-workshop-lab/weather-nyc
+| External Stage| Address |
+| ------------- | ------------- |
+| RAW.CITI_BIKE.AZURE_CITI_BIKE | azure://citibike4clay.blob.core.windows.net/citi-bike/data/ |
+| RAW.CITI_BIKE.S3_NYC_WEATHER | s3://snowflake-workshop-lab/weather-nyc |
