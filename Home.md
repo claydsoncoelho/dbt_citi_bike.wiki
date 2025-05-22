@@ -27,4 +27,8 @@ resource are presented in the next sections.
 ![Citi_Bike](https://github.com/user-attachments/assets/d6e04d86-25af-46ac-ac1b-2c9c45b31b70)
 
 ## Azure Storage Account
+
+The Azure Storage Account contains all csv files with trip data for the entire year 2018.
+**Address**: https://citibike4clay.blob.core.windows.net/citi-bike/data/
+
 ![image](https://github.com/user-attachments/assets/ff020fe3-e359-446d-a651-3c5092005de8)
