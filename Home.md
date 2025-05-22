@@ -26,3 +26,5 @@ resource are presented in the next sections.
 
 ![Citi_Bike](https://github.com/user-attachments/assets/d6e04d86-25af-46ac-ac1b-2c9c45b31b70)
 
+## Azure Storage Account
+![image](https://github.com/user-attachments/assets/ff020fe3-e359-446d-a651-3c5092005de8)
