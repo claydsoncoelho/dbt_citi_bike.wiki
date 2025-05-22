@@ -62,3 +62,7 @@ The following roles were created in Snowflake:
 | Role | Description |
 | ------------- | ------------- |
 | ROLE_INGESTION | Used for ingestion tools to ingest data into Snowflake Raw database only. |
+| DEV_ROLE_TRANSFORMATION| Used by dbt for data transformation across Snowflake DEV databases. |
+| TEST_ROLE_TRANSFORMATION| Used by dbt for data transformation across Snowflake TEST databases. |
+| PROD_ROLE_TRANSFORMATION| Used by dbt for data transformation across Snowflake PROD databases. |
+| PROD_ROLE_REPORT| Used by Power BI for querying Snowflake PROD DW database only. |
