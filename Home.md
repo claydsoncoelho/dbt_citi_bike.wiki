@@ -19,3 +19,4 @@ This is a brief list of addresses to various resources that comprise the Alpine 
 | GitHub | https://github.com/claydsoncoelho/dbt_citi_bike  |
 | Snowflake| https://qhxkzjt-py85699.snowflakecomputing.com  |
 | Power BI| https://app.powerbi.com/groups/me/reports/5b67c3fb-0ad1-4d61-87ba-bc51ff7c239f?experience=power-bi&subfolderId=8864  |
+| dbt | https://cloud.getdbt.com/dashboard/98323/projects/393000/ |
