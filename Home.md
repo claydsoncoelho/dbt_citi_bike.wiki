@@ -43,4 +43,10 @@ The Amazon S3 Bucket contains all json files with weather data of New York City.
 
 ## Snowflake
 
-A temporary Snowflake account was created for this project, which is likely expired by now, but the Snowflake components can be recreated in a new Snowflake account using the deployment script located in this repository, at /not_dbt_resources/snowflake_deployment.sql: https://github.com/claydsoncoelho/dbt_citi_bike/blob/prod/not_dbt_resources/snowflake_deployment.sql
+A temporary Snowflake account was created for this project, which is likely expired by now, but the Snowflake components can be recreated in a new Snowflake account using the deployment script located in this repository, at **/not_dbt_resources/snowflake_deployment.sql**: https://github.com/claydsoncoelho/dbt_citi_bike/blob/prod/not_dbt_resources/snowflake_deployment.sql
+
+### External Stages
+Two external stages were created to access the files in their respective storage cloud providers:
+
+* RAW.CITI_BIKE.AZURE_CITI_BIKE: azure://citibike4clay.blob.core.windows.net/citi-bike/data/
+* RAW.CITI_BIKE.S3_NYC_WEATHER: s3://snowflake-workshop-lab/weather-nyc
