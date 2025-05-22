@@ -13,7 +13,7 @@ This is a brief list of addresses to various resources that comprise the Alpine 
 
 | Name  | Address |
 | ------------- | ------------- |
-| Azure Blob Source Data | azure://CHANGE-ME.blob.core.windows.net/citi-bike/data/  |
+| Azure Blob Source Data | https://citibike4clay.blob.core.windows.net/citi-bike/data/  |
 | Amazon S3 Bucket Source Data | s3://snowflake-workshop-lab/weather-nyc  |
 | GitHub | https://github.com/claydsoncoelho/dbt_citi_bike  |
 | Snowflake| https://qhxkzjt-py85699.snowflakecomputing.com  |
