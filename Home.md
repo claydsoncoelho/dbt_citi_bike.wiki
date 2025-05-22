@@ -1,5 +1,4 @@
-# As-Built Document
-## Citi Bike
+# As-Built Document - Citi Bike
 
 # Introduction
 This document outlines all the resources that composed the data platform tailored to 
