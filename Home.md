@@ -66,3 +66,7 @@ The following roles were created in Snowflake:
 | TEST_ROLE_TRANSFORMATION| Used by dbt for data transformation across Snowflake TEST databases. |
 | PROD_ROLE_TRANSFORMATION| Used by dbt for data transformation across Snowflake PROD databases. |
 | PROD_ROLE_REPORT| Used by Power BI for querying Snowflake PROD DW database only. |
+
+Those roles were created following the best practices:
+* Principle of Least Privilege: Dictates that a user, role, or process should be granted only the minimum necessary permissions to perform its specific authorized functions, and no more. 
+* Role Hierarchy: When creating roles that will serve as the owners of securable objects in the system, Snowflake recommends creating a hierarchy of custom roles, with the top-most custom role assigned to the system role SYSADMIN. This role structure allows system administrators to manage all objects in the account, such as warehouses and database objects, while restricting management of users and roles to the USERADMIN role.
