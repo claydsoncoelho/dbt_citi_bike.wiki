@@ -52,3 +52,13 @@ Two external stages were created to access the files in their respective storage
 | ------------- | ------------- |
 | RAW.CITI_BIKE.AZURE_CITI_BIKE | azure://citibike4clay.blob.core.windows.net/citi-bike/data/ |
 | RAW.CITI_BIKE.S3_NYC_WEATHER | s3://snowflake-workshop-lab/weather-nyc |
+
+### Roles
+
+The following roles were created in Snowflake:
+
+![image](https://github.com/user-attachments/assets/6b897b0a-52e9-4fa4-915a-517719360ca5)
+
+| Role | Description |
+| ------------- | ------------- |
+| ROLE_INGESTION | Used for ingestion tools to ingest data into Snowflake Raw database only. |
