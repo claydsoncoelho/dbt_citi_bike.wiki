@@ -41,3 +41,6 @@ The Amazon S3 Bucket contains all json files with weather data of New York City.
 
 ![image](https://github.com/user-attachments/assets/d7853ecc-45f6-4d14-90c0-aa1b66ef0895)
 
+## Snowflake
+
+A temporary Snowflake account was created for this project, which is likely expired by now, but the Snowflake components can be recreated in a new Snowflake account using this deployment script: 
